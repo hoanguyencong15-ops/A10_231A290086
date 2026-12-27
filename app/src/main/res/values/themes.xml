@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme sáng cho ứng dụng Album ảnh (Lab A10). -->
+    <style name="Base.Theme.A10_231A290086" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Bật hiệu ứng chuyển cảnh để dùng cho bài nâng cao NC3 (shared element). -->
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowSharedElementsUseOverlay">false</item>
+    </style>
+
+    <style name="Theme.A10_231A290086" parent="Base.Theme.A10_231A290086" />
+</resources>

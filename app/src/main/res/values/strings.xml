@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A10_231A290086</string>
+    <string name="title">Lab A10 – Album ảnh</string>
+    <string name="huong_dan">Chạm vào một ảnh để xem lớn, rồi vuốt ngang để chuyển ảnh. Giữ lâu một ảnh để xóa.</string>
+    <string name="doi_cot">Đổi số cột</string>
+    <string name="desc_anh">Ảnh trong album</string>
+    <string name="anh_so">Ảnh %1$d</string>
+    <string name="so_cot">Đang hiển thị %1$d cột</string>
+    <string name="chi_so">%1$d / %2$d</string>
+
+    <!-- Bài nâng cao NC2: lưới so le -->
+    <string name="che_do_luoi_deu">Bố cục: Lưới đều</string>
+    <string name="che_do_so_le">Bố cục: Lưới so le</string>
+    <string name="da_chuyen_so_le">Đã chuyển sang lưới so le (StaggeredGridLayoutManager)</string>
+    <string name="da_chuyen_luoi_deu">Đã chuyển về lưới đều (GridLayoutManager)</string>
+
+    <!-- Bài nâng cao NC1: làm lại bằng GridView -->
+    <string name="xem_gridview">Mở bản GridView (NC1)</string>
+    <string name="tieu_de_gridview">So sánh: GridView + BaseAdapter</string>
+    <string name="huong_dan_gridview">Bản làm lại bằng GridView + BaseAdapter (NC1). Bấm “Đổi số cột” để so sánh với RecyclerView.</string>
+    <string name="so_cot_gridview">GridView: đang hiển thị %1$d cột</string>
+    <string name="quay_lai">Quay lại</string>
+    <string name="gridview_ghichu">Ghi chú NC1: GridView cũng đổi được số cột lúc chạy bằng setNumColumns(), nhưng ViewHolder phải tự viết bằng setTag/getTag, không có hiệu ứng thêm/xóa từng ô, không có LayoutManager để đổi sang dạng so le hay cuộn ngang.</string>
+    <string name="da_chon_gridview">GridView: bạn vừa chọn %1$s</string>
+
+    <!-- Bài nâng cao NC4: xóa ảnh bằng notifyItemRemoved + Hoàn tác -->
+    <string name="xoa_anh_title">Xóa ảnh</string>
+    <string name="xoa_anh_hoi">Bạn có chắc muốn xóa \"%1$s\" khỏi album?</string>
+    <string name="xoa">Xóa</string>
+    <string name="huy">Hủy</string>
+    <string name="da_xoa_anh">Đã xóa %1$s</string>
+    <string name="hoan_tac">HOÀN TÁC</string>
+    <string name="album_trong">Album trống — không còn ảnh nào. Hãy khởi động lại ứng dụng để nạp lại album mẫu.</string>
+
+    <!-- Màn hình xem ảnh lớn -->
+    <string name="goi_y_viewer">Vuốt ngang để chuyển ảnh</string>
+    <string name="mo_ta_anh_1">Hoàng hôn trên biển</string>
+    <string name="mo_ta_anh_2">Dãy núi phủ mây</string>
+    <string name="mo_ta_anh_3">Phố đêm rực rỡ</string>
+    <string name="mo_ta_anh_4">Bãi biển nắng vàng</string>
+    <string name="mo_ta_anh_5">Cánh đồng hoa</string>
+    <string name="mo_ta_anh_6">Hồ nước và con thuyền</string>
+    <string name="mo_ta_anh_7">Rừng thông xanh</string>
+    <string name="mo_ta_anh_8">Ngôi nhà mùa đông</string>
+</resources>

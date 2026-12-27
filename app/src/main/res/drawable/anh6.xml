@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- anh6: Hồ nước và con thuyền (tỉ lệ ngang 320x210) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="210dp"
+    android:viewportWidth="320"
+    android:viewportHeight="210">
+
+    <path android:pathData="M0,0 H320 V124 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="0"
+                android:endY="124"
+                android:type="linear">
+                <item android:color="#FFFFECD2" android:offset="0.0" />
+                <item android:color="#FFFCB69F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#FFFFF1C1"
+        android:pathData="M150,84 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0" />
+
+    <path
+        android:fillColor="#FFB39DDB"
+        android:pathData="M0,112 L64,58 L128,100 L192,46 L258,98 L320,66 V124 H0 Z" />
+    <path
+        android:fillColor="#FFEDE7F6"
+        android:pathData="M192,46 L180,64 L188,61 L194,68 L202,60 L206,63 Z M64,58 L54,72 L60,70 L65,76 L71,68 L74,70 Z" />
+
+    <path android:pathData="M0,116 H320 V210 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="116"
+                android:endX="0"
+                android:endY="210"
+                android:type="linear">
+                <item android:color="#FF5B86E5" android:offset="0.0" />
+                <item android:color="#FF2A4D8F" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#66FFF1C1"
+        android:pathData="M136,130 h28 v4 h-28 z M130,140 h40 v4 h-40 z M134,150 h32 v4 h-32 z" />
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M20,128 h44 v3 h-44 z M44,146 h34 v3 h-34 z M250,134 h44 v3 h-44 z M230,154 h36 v3 h-36 z M24,176 h52 v3 h-52 z M252,182 h44 v3 h-44 z" />
+
+    <path
+        android:fillColor="#FF6D4C41"
+        android:pathData="M118,150 L202,150 L190,168 L132,168 Z" />
+    <path
+        android:fillColor="#FFD7CCC8"
+        android:pathData="M144,136 H178 V150 H144 Z" />
+    <path
+        android:fillColor="#FF8D6E63"
+        android:pathData="M138,136 L161,122 L184,136 Z" />
+    <path
+        android:fillColor="#FF5D4037"
+        android:pathData="M159,104 h4 v20 h-4 z" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M165,108 L190,130 L165,130 Z" />
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M124,176 h72 v4 h-72 z" />
+</vector>

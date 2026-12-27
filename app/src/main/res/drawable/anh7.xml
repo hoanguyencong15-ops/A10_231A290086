@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- anh7: Rừng thông xanh (tỉ lệ dọc cao 220x330) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="220dp"
+    android:height="330dp"
+    android:viewportWidth="220"
+    android:viewportHeight="330">
+
+    <path android:pathData="M0,0 H220 V330 H0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="0"
+                android:endY="330"
+                android:type="linear">
+                <item android:color="#FFC9E4FF" android:offset="0.0" />
+                <item android:color="#FFEAF7FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#CCFFF3B0"
+        android:pathData="M170,58 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+
+    <path
+        android:fillColor="#FFA5D6A7"
+        android:pathData="M0,228 L30,164 L60,228 Z M86,214 L114,148 L142,214 Z M150,224 L180,158 L210,224 Z" />
+
+    <path
+        android:fillColor="#FF33691E"
+        android:pathData="M0,272 Q60,250 120,268 T220,262 V330 H0 Z" />
+
+    <path
+        android:fillColor="#FF5D4037"
+        android:pathData="M56,240 h8 v46 h-8 z M145,236 h10 v52 h-10 z M186,252 h8 v40 h-8 z M30,262 h8 v36 h-8 z" />
+
+    <path
+        android:fillColor="#FF388E3C"
+        android:pathData="M38,156 L64,208 L12,208 Z M38,192 L70,244 L6,244 Z" />
+    <path
+        android:fillColor="#FF2E7D32"
+        android:pathData="M60,96 L92,160 L28,160 Z M60,140 L100,210 L20,210 Z M60,184 L106,250 L14,250 Z M190,148 L216,202 L164,202 Z M190,188 L222,244 L158,244 Z" />
+    <path
+        android:fillColor="#FF1B5E20"
+        android:pathData="M150,78 L184,148 L116,148 Z M150,126 L192,198 L108,198 Z M150,174 L198,240 L102,240 Z" />
+
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M60,112 L76,146 L44,146 Z M150,96 L168,132 L132,132 Z" />
+</vector>
